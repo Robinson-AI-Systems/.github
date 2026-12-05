@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Robinson AI Systems — Business software, built and run by AI agents" width="100%">
+  <img src="assets/banner.png" alt="Robinson AI Systems — Practical software. More capable AI." width="100%">
 </p>
 
 <p align="center">
@@ -13,9 +13,9 @@
 Robinson AI Systems is a software studio in Greeley, Colorado. Our products are designed, built, verified and operated day-to-day by teams of AI agents working under the founder's direction. That is not a slogan — it is the company's actual operating model. The founder sets the direction and makes the decisions; agent teams do the building, testing and releasing, and nothing is called done until it has been checked against evidence.
 
 <p align="center">
-  <a href="https://robinsonaisystems.com"><img src="https://img.shields.io/badge/Website-robinsonaisystems.com-4a2545?style=flat-square" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/chrisrobinsonai"><img src="https://img.shields.io/badge/LinkedIn-T.%20Chris%20Robinson-4a2545?style=flat-square" alt="LinkedIn"></a>
-  <a href="mailto:ops@robinsonaisystems.com"><img src="https://img.shields.io/badge/Email-ops%40robinsonaisystems.com-4a2545?style=flat-square" alt="Email"></a>
+  <a href="https://robinsonaisystems.com"><img src="https://img.shields.io/badge/Website-robinsonaisystems.com-00B67A?style=flat-square" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/chrisrobinsonai"><img src="https://img.shields.io/badge/LinkedIn-T.%20Chris%20Robinson-00B67A?style=flat-square" alt="LinkedIn"></a>
+  <a href="mailto:ops@robinsonaisystems.com"><img src="https://img.shields.io/badge/Email-ops%40robinsonaisystems.com-00B67A?style=flat-square" alt="Email"></a>
 </p>
 
 ## What we build
